@@ -9,7 +9,7 @@
         And yet another included benefit is speed. Because the browser doesn't have to decompress the entire HTML every time you launch (the pre-decompressed code is already cached
         in-memory), and most modern browsers employ V8 bytecode caching, smaller assets can be processed asynchronously while the engine starts up, which means the game launches about 14x faster. 
 
-        Essentially, this is getting the same performance of an integrated web sever but it's all local.
+        Essentially, this is getting the same performance of an integrated web sever but it's all running locally.
 */
 
 "use strict";
@@ -62,8 +62,6 @@
                 makePatternB("dweb.link"),
                 makePatternA("w3s.link"),
                 makePatternA("storry.tv"),
-                
-                // NFTstorage no longer accepts uploads so I may remove this if I need to make some major updates to the loader
                 makePatternB("nftstorage.link")
         ];
 
